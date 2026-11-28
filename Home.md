@@ -14,7 +14,7 @@ FireCraft is an open source raster and vector graphics editor. The documentation
 | [Tutorials](https://aliasfoxkde.github.io/FireCraft-CraftAnything-Experiment/documentation/#doc=docs%2Ftutorials%2FREADME.md) | Guided drawing, editing, pages/states, and export lessons |
 | [Feature guides](https://aliasfoxkde.github.io/FireCraft-CraftAnything-Experiment/documentation/#doc=docs%2Ffeatures%2FREADME.md) | Canvas, tools, panels, files, and automation inventory |
 | [Keybindings](https://aliasfoxkde.github.io/FireCraft-CraftAnything-Experiment/documentation/#doc=docs%2Ftutorials%2Fkeybindings.md) | Keyboard shortcut reference and focus notes |
-| [Troubleshooting](https://aliasfoxkde.github.io/FireCraft-CraftAnything-Experiment/documentation/#doc=docs%2FA11Y.md) | Accessibility checks, known limits, and issue reporting |
+| [Accessibility checklist](https://aliasfoxkde.github.io/FireCraft-CraftAnything-Experiment/documentation/#doc=docs%2FA11Y.md) | Current accessibility checks, evidence, and known limits |
 
 ## Project and development
 
