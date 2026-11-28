@@ -1,0 +1,1 @@
+[FireCraft Documentation](https://aliasfoxkde.github.io/FireCraft-CraftAnything-Experiment/documentation/) · [Source and releases](https://github.com/aliasfoxkde/FireCraft-CraftAnything-Experiment) · [Issue tracker](https://github.com/aliasfoxkde/FireCraft-CraftAnything-Experiment/issues)
